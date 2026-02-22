@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, rgba(128,0,128,0.05), rgba(128,0,128,0.15));
+  color: #222;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header h1 {
+  background-color: #4b0082;
+  color: #fff;
+  padding: 15px 0;
+  margin: 0;
+  font-size: 28px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 10px auto;
+}
+
+ul li {
+  background-color: #fff;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form {
+  background-color: #fff;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 5px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form button {
+  margin-bottom: 8px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+form input {
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+form button {
+  background-color: #4b0082;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+form button:hover {
+  background-color: #6a0dad;
+}
+
+section {
+  margin: 15px 10px;
+}
+
+#form-message {
+  font-size: 14px;
+  margin-top: 5px;
+}
