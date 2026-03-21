@@ -1,37 +1,36 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Парикмахерская “Твой стиль”</title>
+  <title>Barbershop “Your Style”</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Парикмахерская “у васи”</h1>
+    <h1>Barbershop “Vasya’s”</h1>
   </header>
 
   <section class="work-hours">
-    <h2>Режим работы</h2>
+    <h2>Working Hours</h2>
     <ul>
-      <li>Пн–Пт: 10:00–20:00</li>
-      <li>Сб–Вс: 10:00–18:00</li>
+      <li>Mon–Fri: 10:00–20:00</li>
+      <li>Sat–Sun: 10:00–18:00</li>
     </ul>
     <p id="status"></p>
   </section>
 
   <section class="booking">
-    <h2>Регистрация на стрижку</h2>
+    <h2>Haircut Booking</h2>
     <form id="form">
-      <input type="text" name="name" placeholder="Имя" required>
-      <input type="text" name="phone" placeholder="Телефон" required>
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="text" name="phone" placeholder="Phone" required>
       <input type="datetime-local" name="datetime" required>
-      <button type="submit">Записаться</button>
+      <button type="submit">Book</button>
     </form>
     <p id="form-message"></p>
   </section>
 
   <script src="script.js"></script>
 </body>
-
 </html>
